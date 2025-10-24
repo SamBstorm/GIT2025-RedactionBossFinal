@@ -10,7 +10,7 @@ L'entité que l'on nomme le Gardien des Archives Perdues n'est pas un monstre, m
 
 
 
-Les motivations profondes du Gardien des Archives Perdues sont en réalité très personnelles : il ne cherche pas à détruire le monde, mais plutôt à **\[UN BUT ÉGOÏSTE ET RIDICULE]**. Pour atteindre cet objectif, il a besoin de rassembler **\[TROIS OBJETS DE QUÊTE TOTALEMENT DISPARATES]** : **\[OBJET 1]**, **\[OBJET 2]**, et le fameux **\[OBJET 3]**. Ces trois objets, une fois unis, créent non pas une explosion d'énergie, mais une **\[CONSÉQUENCE INATTENDUE ET HUMILIANTE]**. C'est le secret qu'il protège farouchement.
+Les motivations profondes du Gardien des Archives Perdues sont en réalité très personnelles : il ne cherche pas à détruire le monde, mais plutôt à **retrouver une BD des Schtroumpfs de manière à pouvoir invoquer un Baba au Schtroumpfs depuis ce plan et enfin pouvoir goûter ce goût qu'il s'était imaginé des milliers de fois étant petit**. Pour atteindre cet objectif, il a besoin de rassembler **le starterpack du palais de Doberman** : **une BD original des Schtroumpfs (de préférence un tôme où le Schtroumpfs à lunettes se fait tabasser)**, **une baguette d'invocation Morts-vivants/BD pour enfants**, et la fameuse **crème anglaise de mamy (au cas où si la hype n'était pas à la hauteur)**. Ces trois objets, une fois unis, créent non pas une explosion d'énergie, mais une **faille arcanique de puissance e exposant 679,32 (et parfois un tabouret bancal)**. C'est le secret qu'il protège farouchement.
 
 
 
