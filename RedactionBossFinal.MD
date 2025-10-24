@@ -18,5 +18,5 @@ Les motivations profondes du Gardien des Archives Perdues sont en réalité trè
 
 
 
-Le combat contre le Gardien des Archives Perdues est une épreuve de **\[QUALITÉ HUMAINE NON LIÉE AU JEU]**. Son attaque signature est **\[UNE TECHNIQUE OU UN MOUVEMENT DE COMBAT GROTESQUE]**. Son point faible, qui doit rester caché aux joueurs, est qu'il est terriblement sensible à **\[UNE STIMULATION SENSORIELLE OU ÉMOTIONNELLE]**. Pour le vaincre, le joueur doit absolument exécuter **\[UNE MÉCANIQUE DE JEU COMPLÈTEMENT INHABITUELLE OU STUPIDE]** dans la troisième phase du combat, ce qui provoque la **\[DESTRUCTION OU LA TRANSFORMATION FINALE LOUFOQUE]** du Gardien.
+Le combat contre le Gardien des Archives Perdues est une épreuve de **\[Cuisine]**. Son attaque signature est **\[La Charlotte aux Fraises]**. Son point faible, qui doit rester caché aux joueurs, est qu'il est terriblement sensible à **\[La fraise]**. Pour le vaincre, le joueur doit absolument exécuter **\[un dab]** dans la troisième phase du combat, ce qui provoque la **\[Transformation en loutre]** du Gardien.
 
