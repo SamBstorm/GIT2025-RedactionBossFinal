@@ -10,7 +10,7 @@ L'entité que l'on nomme le Gardien des Archives Perdues n'est pas un monstre, m
 
 
 
-Les motivations profondes du Gardien des Archives Perdues sont en réalité très personnelles : il ne cherche pas à détruire le monde, mais plutôt à **\[UN BUT ÉGOÏSTE ET RIDICULE]**. Pour atteindre cet objectif, il a besoin de rassembler **\[TROIS OBJETS DE QUÊTE TOTALEMENT DISPARATES]** : **\[OBJET 1]**, **\[OBJET 2]**, et le fameux **\[OBJET 3]**. Ces trois objets, une fois unis, créent non pas une explosion d'énergie, mais une **\[CONSÉQUENCE INATTENDUE ET HUMILIANTE]**. C'est le secret qu'il protège farouchement.
+Les motivations profondes du Gardien des Archives Perdues sont en réalité très personnelles : il ne cherche pas à détruire le monde, mais plutôt à **retrouver une BD des Schtroumpfs de manière à pouvoir invoquer un Baba au Schtroumpfs depuis ce plan et enfin pouvoir goûter ce goût qu'il s'était imaginé des milliers de fois étant petit**. Pour atteindre cet objectif, il a besoin de rassembler **le starterpack du palais de Doberman** : **une BD original des Schtroumpfs (de préférence un tôme où le Schtroumpfs à lunettes se fait tabasser)**, **une baguette d'invocation Morts-vivants/BD pour enfants**, et la fameuse **crème anglaise de mamy (au cas où si la hype n'était pas à la hauteur)**. Ces trois objets, une fois unis, créent non pas une explosion d'énergie, mais une **faille arcanique de puissance e exposant 679,32 (et parfois un tabouret bancal)**. C'est le secret qu'il protège farouchement.
 
 
 
@@ -18,5 +18,5 @@ Les motivations profondes du Gardien des Archives Perdues sont en réalité trè
 
 
 
-Le combat contre le Gardien des Archives Perdues est une épreuve de **\[QUALITÉ HUMAINE NON LIÉE AU JEU]**. Son attaque signature est **\[UNE TECHNIQUE OU UN MOUVEMENT DE COMBAT GROTESQUE]**. Son point faible, qui doit rester caché aux joueurs, est qu'il est terriblement sensible à **\[UNE STIMULATION SENSORIELLE OU ÉMOTIONNELLE]**. Pour le vaincre, le joueur doit absolument exécuter **\[UNE MÉCANIQUE DE JEU COMPLÈTEMENT INHABITUELLE OU STUPIDE]** dans la troisième phase du combat, ce qui provoque la **\[DESTRUCTION OU LA TRANSFORMATION FINALE LOUFOQUE]** du Gardien.
+Le combat contre le Gardien des Archives Perdues est une épreuve de **\[Cuisine]**. Son attaque signature est **\[La Charlotte aux Fraises]**. Son point faible, qui doit rester caché aux joueurs, est qu'il est terriblement sensible à **\[La fraise]**. Pour le vaincre, le joueur doit absolument exécuter **\[un dab]** dans la troisième phase du combat, ce qui provoque la **\[Transformation en loutre]** du Gardien.
 
